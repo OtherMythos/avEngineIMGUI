@@ -2,7 +2,7 @@
 
 //Only the scancode enum is pulled in - a compile-time constant table, no SDL
 //runtime symbols (the engine statically links SDL and does not re-export it).
-#include <SDL_scancode.h>
+#include <SDL3/SDL_scancode.h>
 
 #include "System/BaseSingleton.h"
 #include "Input/InputRouter.h"

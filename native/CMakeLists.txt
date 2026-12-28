@@ -41,7 +41,7 @@ include_directories(
 
     ${RAPIDJSON_INCLUDE}
 
-    ${SDL2_INCLUDE_DIRS}
+    ${SDL3_INCLUDE_DIRS}
 )
 
 include_directories(${AV_LIBS_DIR}/spdlog/include)
